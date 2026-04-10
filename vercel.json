@@ -1,0 +1,12 @@
+{
+  "experimentalServices": {
+    "frontend": {
+      "routePrefix": "/",
+      "framework": "create-react-app"
+    },
+    "backend": {
+      "routePrefix": "/api",
+      "framework": "fastapi"
+    }
+  }
+}
